@@ -114,15 +114,15 @@ Images 1 to 4 were accepted by Virginie on 2026-11-16 (image 0 is the Preview, r
 
 Posted after the item is public (a link to a private item opens for nobody; `WORKSHOP_COMMENTS.md`). Voice of the owner, under 1000 characters, BBCode links. **Drafts below are for Virginie to rewrite in her own words** (11.j). Register read 2026-11-19: rows added the same day for the three pages below, state `drafted`.
 
-1. **Mlie, on 【AF】SydailyFox (Continued)** (`3540588386`, one message crediting Mlie and the original author Amlifurx together; no second message on the original page `2134320184`, which is `not_applicable`). State: `drafted`.
+1. **Mlie, on 【AF】SydailyFox (Continued)** (`3540588386`, one message crediting Mlie and the original author Amlifurx together; no second message on the original page `2134320184`, which is `not_applicable`). State: `posted 2026-11-20`.
 
    > The one lamp this mod adds could only exist on top of your SydailyFox: base def, architect tab and categories all come from it. Thank you Mlie for carrying Amlifurx's fox world to 1.6 and keeping it tidy, and thank you Amlifurx for the lamps this all started from. My little marble bamboo lantern is here: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3806767650]Fox Lamp Renew[/url]. If you ever want it changed or gone, say so.
 
-2. **Megapa3yM, on 【1.5】Fox Lamp Forked** (`3248294052`). State: `drafted`. The fork is dead for 1.6; the message tells them where the piece lives now.
+2. **Megapa3yM, on 【1.5】Fox Lamp Forked** (`3248294052`). State: `posted 2026-11-20`. The fork is dead for 1.6; the message tells them where the piece lives now.
 
    > You kept AmliFurx's marble bamboo lantern alive through 1.5, with a clear promise to remove it if he asked, and that promise is what I passed on. It lights now, and runs on 1.6: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3806767650]Fox Lamp Renew[/url]. Thank you Megapa3yM for the fork it grew from.
 
-3. **AmliFurx, on Fox Lamp** (`2166575832`). State: `drafted`, to post after the publication (Virginie, 2026-11-19: the Workshop link is private until then): the original page is dead (1.2); a message there goes to the author of the piece, not a second message on a Continued page, because Fox Lamp is not the original of SydailyFox. Draft:
+3. **AmliFurx, on Fox Lamp** (`2166575832`). State: `posted 2026-11-20`; was to post after the publication (Virginie, 2026-11-19: the Workshop link is private until then): the original page is dead (1.2); a message there goes to the author of the piece, not a second message on a Continued page, because Fox Lamp is not the original of SydailyFox. Draft:
 
    > The marble bamboo lantern, the joke and the signature are yours and I kept them word for word. It lights now and runs on 1.6: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3806767650]Fox Lamp Renew[/url]. Thank you AmliFurx for the piece. If you ever want it gone, say so.
 
