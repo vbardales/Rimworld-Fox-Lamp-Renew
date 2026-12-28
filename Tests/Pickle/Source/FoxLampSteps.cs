@@ -288,8 +288,8 @@ namespace FoxLampRenew.PickleSteps
         /// The start of the lamp's description in the language the pass was staged with, asserted against
         /// the value written here for that language. One scenario runs in both passes: it reads the active
         /// language and compares with the value for it, and fails, naming the language, if the pass runs in
-        /// one it was not given a value for. The label is not asserted: "Fox Lamp" is deliberately the same
-        /// in French, it is the title AmliFurx gave the piece. In developer mode, which every Pickle run is,
+        /// one it was not given a value for. The label is asserted too: "Fox Lamp" in English, the title AmliFurx
+        /// gave the piece, and "Lampe Fox" in French (Virginie, 2026-11-13). In developer mode, which every Pickle run is,
         /// a missing key shows as accented gibberish, so an absent French entry fails the comparison.
         /// </summary>
         [Then("Fox Lamp: the description of the lamp starts with {string} in English and {string} in French")]
@@ -298,15 +298,15 @@ namespace FoxLampRenew.PickleSteps
             ThingDef def = DefDatabase<ThingDef>.GetNamedSilentFail(LampDef);
             ctx.Assert(def != null, $"no ThingDef \"{LampDef}\": the def did not load");
             string language = ActiveLanguage();
-            string expected;
-            if (LanguageIs(language, "English")) expected = english;
-            else if (LanguageIs(language, "French")) expected = french;
+            string expected, expectedLabel;
+            if (LanguageIs(language, "English")) { expected = english; expectedLabel = "Fox Lamp"; }
+            else if (LanguageIs(language, "French")) { expected = french; expectedLabel = "Lampe Fox"; }
             else { ctx.Assert(false, $"this scenario has values for English and French only; the pass runs in {language}"); return; }
             string actual = def.description ?? "";
             ctx.Assert(actual.StartsWith(expected, StringComparison.Ordinal),
                 $"in {language} the description starts \"{(actual.Length > 60 ? actual.Substring(0, 60) : actual)}\", expected it to start \"{expected}\"");
             string label = def.label ?? "";
-            ctx.Assert(label == "Fox Lamp", $"the label reads \"{label}\" in {language}; it is deliberately \"Fox Lamp\" in both");
+            ctx.Assert(label == expectedLabel, $"the label reads \"{label}\" in {language}, expected \"{expectedLabel}\"");
         }
     }
 }
