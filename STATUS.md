@@ -16,14 +16,14 @@ workshop_required_items: done, 2026-11-20 (Virginie: Mlie.AFSydailyFox 354058838
 showcase:     complete
 tested_on:    2026-10-02 (English 2026-09-28 and 2026-09-29, French 2026-09-28 and 2026-10-02, incompatibility pass 2026-09-29)
 workshop:     3806767650 (0.1.0 prepublication, private item, not tested or reviewed)
-workflow_stage: cleanUp[1.0.0]
+workflow_stage: dormant[1.0.0]
 remaining:
   - 1.0.0 is published, public, watched and thanked; non-regression green on 2026-12-28: English 14/14, French 06 and 07 2/2, incompatible fork 2/2 (Tests/Pickle/Evidence/noreg-*). Older notes: git log of this file.
   - 1.7 watch: the dependency page 3540588386 says it was re-released for RimWorld 1.7 as a new item 3841646678 and gets no more updates; at the 1.7 pass change the dependency id and the Steam Required item.
   - unverified: the upgrade case (TESTING.md 13.4, a save made before the light existed): no step can make that save. Not
     applicable to the gate, residual risk.
 session:      local_4d5ec83f-1052-4291-bf9a-7d4baa33373e
-updated:      2026-12-28 replay 14.a..14.j: stage cleanUp[1.0.0], owner yes relayed by Luciole, first open 14.c. Before: 2026-11-20 replay startWatch.. typed by Virginie (ledger FoxLampRenew-20261120-startWatch-end.tsv): 14.b, 14.d, 14.f to 14.i done, stage runNoRegression[1.0.0], first open 14.a (rerun of the suite on the published build). Earlier states: git log of STATUS.md.
+updated:      2026-12-28 replays 14.a..14.j and 14.c..14.e: stage dormant[1.0.0], owner yes relayed by Luciole; nothing to remove from the WSL cache. Before: 2026-11-20 replay startWatch.. typed by Virginie (ledger FoxLampRenew-20261120-startWatch-end.tsv): 14.b, 14.d, 14.f to 14.i done, stage runNoRegression[1.0.0], first open 14.a (rerun of the suite on the published build). Earlier states: git log of STATUS.md.
 settings_audit: not_applicable
 ecosystem_line: 1.0
 thanks_drafted_line: 1.0
