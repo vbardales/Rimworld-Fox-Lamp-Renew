@@ -66,7 +66,7 @@ person opened: two night stills of `03` once, inspect pane of `07` each language
 
 - RimWorld 1.6. **No DLC required.** `Artistic` meditation focus is Core def, not Royalty, so scenario 10 works on bare install. Development mode on, so silent failures become red text.
 - Enable **Harmony**, required by installed SydailyFox dependency, before SydailyFox.
-- **【AF】SydailyFox (Continued)** (`Mlie.AFSydailyFox`, Workshop 3540588386) must be installed and
+- **【AF】SydailyFox (Continued)** (`Mlie.AFSydailyFox`, Workshop 3540588386 on 1.6, 3841646678 on 1.7) must be installed and
   loaded **before** this mod. Hard requirement, not courtesy: parent def, architect tab and both item categories all come from it.
 - **【1.5】Fox Lamp Forked** (`mg.ferianstory.foxlamp`) must be **disabled**. Still in Workshop folder, declares same `Fox_Lamp`. See scenario 14.
 - Log to read afterwards, and attach to any report:

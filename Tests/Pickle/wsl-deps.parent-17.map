@@ -1,0 +1,4 @@
+# RimWorld 1.7 pass: the minimal pass with the parent mod's 1.7 item. Mlie re-released SydailyFox for 1.7 as a new Workshop item with the
+# same packageId; the older item (wsl-ids.map) supports 1.6 only. A line here overrides the id of wsl-ids.map for this pass.
+# Filter: '01-loads,02-construction,03-light-fuel-switch,04-meditation-and-moving,05-save-reload,06-language,07-inspect-pane'
+Mlie.AFSydailyFox        3841646678

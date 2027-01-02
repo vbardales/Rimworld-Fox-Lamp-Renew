@@ -41,7 +41,9 @@ built before removing it mid-save.
 ## It requires 【AF】SydailyFox (Continued)
 
 Not a courtesy listing — a hard requirement.
-https://steamcommunity.com/sharedfiles/filedetails/?id=3540588386 (`Mlie.AFSydailyFox`)
+https://steamcommunity.com/sharedfiles/filedetails/?id=3841646678 (`Mlie.AFSydailyFox`), or
+https://steamcommunity.com/sharedfiles/filedetails/?id=3540588386 on RimWorld 1.6: Mlie
+publishes the two as separate Workshop items with the same packageId.
 
 `Fox_Lamp` inherits `AF_NaturalBuildingBase` from it, sits in its `AF_Thankyou` architect
 tab, and files itself under two of its `AF_TC_*` categories. Without it the def does not

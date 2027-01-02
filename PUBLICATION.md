@@ -24,7 +24,7 @@ It appears in the "AmliFurx" architect tab, alongside the other thank-you pieces
 
 ## READ THIS BEFORE SUBSCRIBING
 
-If you are here for the fox lamps (the fur lights, the tiny one, the bamboo shoot lamp) you do not want this mod. You want [【AF】SydailyFox (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3540588386), which is required below and which already ships every one of them, for the latest RimWorld version, unchanged.
+If you are here for the fox lamps (the fur lights, the tiny one, the bamboo shoot lamp) you do not want this mod. You want [【AF】SydailyFox (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3841646678), which is required below and which already ships every one of them, for the latest RimWorld version, unchanged.
 
 The 1.5 mod this one comes from was a fork of that mod's lamps. All of them have since been carried forward by Mlie in the parent mod itself, so republishing them here would only put duplicate defNames against a mod you are required to have. Exactly one def in the fork was never in the parent: this one. That is all this mod adds.
 
@@ -32,7 +32,7 @@ If you are still subscribed to that 1.5 fork, unsubscribe or disable it. This mo
 
 ## REQUIRES 【AF】SydailyFox (Continued)
 
-Not a courtesy listing, a hard requirement. The piece inherits its base def, its architect tab and both of its item categories from [that mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3540588386). Without it, this mod does nothing but log errors.
+Not a courtesy listing, a hard requirement. The piece inherits its base def, its architect tab and both of its item categories from [that mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3841646678). Without it, this mod does nothing but log errors. On RimWorld 1.6, take [its 1.6 version](https://steamcommunity.com/sharedfiles/filedetails/?id=3540588386) instead: Mlie publishes the two as separate Workshop items.
 
 ## THE ONE THING THAT IS NOT A REPAIR: IT LIGHTS
 
@@ -74,7 +74,7 @@ The port and this description were written with Claude Code (Anthropic), under h
 
 AmliFurx, for the piece, made in July 2020.
 Megapa3yM, for keeping it running through 1.5.
-Mlie, for [【AF】SydailyFox (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3540588386), the parent mod this one stands on.
+Mlie, for [【AF】SydailyFox (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3841646678), the parent mod this one stands on.
 [Pickle](https://steamcommunity.com/sharedfiles/filedetails/?id=3791648678) and PickleTools, the test tools that played every scenario (development only, never a dependency of this mod).
 
 The gallery was played in my own test colony with a set of body, face and hair mods, listed in ATTRIBUTION.md on GitHub. See ATTRIBUTION.md for all of it. No licence is claimed over AmliFurx's or Megapa3yM's work; this is an unofficial continuation, taken down on request.
@@ -84,11 +84,11 @@ The gallery was played in my own test colony with a set of body, face and hair m
 
 ## Dependencies and DLC
 
-- **Required:** 【AF】SydailyFox (Continued) (`Mlie.AFSydailyFox`, Workshop `3540588386`), declared in `modDependencies` with its Workshop URL, and `loadAfter` it. The def inherits `AF_NaturalBuildingBase`, `AF_Thankyou` and both `AF_TC_*` categories from it. Also to be set by hand by the owner as a "Required item" on the Steam page (`workshop_required_items`, AUDIT.md 4.g).
+- **Required:** 【AF】SydailyFox (Continued) (`Mlie.AFSydailyFox`), declared with its Workshop URL, and `loadAfter` it: Workshop `3841646678` in `modDependencies` (RimWorld 1.7), Workshop `3540588386` in `modDependenciesByVersion` for 1.6. The def inherits `AF_NaturalBuildingBase`, `AF_Thankyou` and both `AF_TC_*` categories from it. Also to be set by hand by the owner as a "Required item" on the Steam page (`workshop_required_items`, AUDIT.md 4.g).
 - **Incompatible:** 【1.5】Fox Lamp Forked (`mg.ferianstory.foxlamp`, Workshop `3248294052`), declared in `incompatibleWith`: same defName `Fox_Lamp`.
 - **No optional compatibility** (`Check-OptionalCompat` OK, 0 targets; no `OptionalCompat.xml`), **no DLC**, no patch, no assembly.
 - Checked in sources on 2026-11-19 (`STATUS.md`, `dependencies`).
-- **Watch for 1.7:** the parent page `3540588386` says that with RimWorld 1.7 it was re-released as a new Workshop item (`3841646678`, assets cached) and that this version receives no further update. Our hard dependency is frozen for 1.6. Revisit at the 1.7 pass: the dependency id (and the Steam "Required item") will have to change then.
+- **RimWorld 1.7 (dependency changed 2027-01-02, unreleased):** the parent page `3540588386` says that with RimWorld 1.7 it was re-released as a new Workshop item (`3841646678`, assets cached) and that this version receives no further update. Both items carry the same packageId, each supports one game version only. The Steam "Required item" still is the 1.6 one: the owner changes it by hand when the version is published.
 
 ## Adult content boxes
 

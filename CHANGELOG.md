@@ -4,6 +4,12 @@ Format inspired by [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 This file serves the repository and the writing of Steam patch notes; RimWorld does not
 display it in game.
 
+## [Unreleased]
+
+### Changed
+
+- The required mod, 【AF】SydailyFox (Continued), was re-released by Mlie as a new Workshop item for RimWorld 1.7 (`3841646678`). `modDependencies` names the new item and `modDependenciesByVersion` keeps the older one (`3540588386`) for 1.6. Both have the same packageId. RimWorld 1.7 itself is not declared yet: it waits for a green run.
+
 ## [1.0.0] - 2026-11-20
 
 Changed since 0.1.0: the About description has been reshaped into the labelled `IF I GO QUIET` / `AI-GENERATED` / `THANKS`
