@@ -29,7 +29,7 @@ Feature: a colonist builds the lamp, and finishing it sets up the art without a 
     And I use the build designator for "Fox_Lamp" at (145, 150)
     Then a blueprint for "Fox_Lamp" is at (145, 150)
     Given game speed is ultrafast
-    When I wait for the "Fox_Lamp" at (145, 150) to be built
+    When Fox Lamp: the game runs until the lamp at x=145 z=150 is built, at most 40000 ticks
     Then a "Fox_Lamp" is at (145, 150)
     And Fox Lamp: the lamp at x=145 z=150 is a work of art in the game's own class
     And Fox Lamp: the lamp at x=145 z=150 has a generated title, an author and no quality

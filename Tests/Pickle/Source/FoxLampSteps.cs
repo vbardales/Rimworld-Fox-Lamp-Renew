@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Threading.Tasks;
 using RimWorks.Pickle;
 using RimWorld;
 using Verse;
@@ -54,6 +55,32 @@ namespace FoxLampRenew.PickleSteps
             T comp = lamp.GetComp<T>();
             ctx.Assert(comp != null, $"the lamp carries no {typeof(T).Name}");
             return comp;
+        }
+
+        // ------------------------------------------------------------------ building it, counted in ticks
+
+        /// <summary>
+        /// Waits for the colonist to finish the lamp, counted in game ticks. Pickle's own "I wait for ... to be built" stops after
+        /// 180 real seconds, and on a slow renderer (RimWorld 1.7 on the test machine) the marble was still on its way by then.
+        /// The ticks are run from the polled condition, which is called on the game's thread, so the drawing speed no longer counts.
+        /// </summary>
+        [When("Fox Lamp: the game runs until the lamp at x={int} z={int} is built, at most {int} ticks", TimeoutSeconds = 270f)]
+        public async Task RunUntilBuilt(PickleContext ctx, int x, int z, int maxTicks)
+        {
+            Map map = CurrentMap(ctx);
+            var cell = new IntVec3(x, 0, z);
+            ctx.Require(cell.InBounds(map), $"x={x} z={z} is off the map");
+            int start = Find.TickManager.TicksGame;
+            Func<bool> built = () => cell.GetThingList(map).Any(t => t.def.defName == LampDef);
+            Func<int> ran = () => Find.TickManager.TicksGame - start;
+            await ctx.AssertEventually(() =>
+            {
+                if (!UnityData.IsInMainThread) return false;
+                for (int i = 0; i < 100 && !built() && ran() < maxTicks; i++) Find.TickManager.DoSingleTick();
+                return built() || ran() >= maxTicks;
+            }, () => $"the game only ran {ran()} ticks in the time given", 260f);
+            ctx.Assert(built(), $"no {LampDef} at x={x} z={z} after {ran()} ticks; the cell holds: "
+                + string.Join(", ", cell.GetThingList(map).Select(t => t is Frame frame ? $"{t.def.defName} at {frame.PercentComplete:P0}" : t.def.defName)));
         }
 
         // ------------------------------------------------------------------ selecting
